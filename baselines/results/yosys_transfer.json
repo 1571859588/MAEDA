@@ -1,0 +1,28 @@
+{
+ "naive_judge": {
+  "macro_f1": 0.5044,
+  "per_type": {
+   "Retrieval Error": 0.5714,
+   "Incorrect Refusal": 0.8696,
+   "Incorrect Non-Refusal": 0.0526,
+   "Contradiction": 0.6429,
+   "Missing": 0.3077,
+   "Command/Parameter Hallucination": 0.3462,
+   "Example Hallucination": 0.7407
+  },
+  "n": 99
+ },
+ "geval_style": {
+  "macro_f1": 0.5062,
+  "per_type": {
+   "Retrieval Error": 0.55,
+   "Incorrect Refusal": 0.8696,
+   "Incorrect Non-Refusal": 0.0556,
+   "Contradiction": 0.6923,
+   "Missing": 0.3333,
+   "Command/Parameter Hallucination": 0.4,
+   "Example Hallucination": 0.6429
+  },
+  "n": 99
+ }
+}

@@ -1,0 +1,184 @@
+[
+ [
+  "Incorrect Refusal"
+ ],
+ [
+  "Command/Parameter Hallucination"
+ ],
+ [
+  "Retrieval Error",
+  "Incorrect Non-Refusal",
+  "Command/Parameter Hallucination",
+  "Example Hallucination"
+ ],
+ [
+  "Retrieval Error",
+  "Incorrect Non-Refusal",
+  "Command/Parameter Hallucination"
+ ],
+ [
+  "Retrieval Error",
+  "Incorrect Non-Refusal",
+  "Command/Parameter Hallucination"
+ ],
+ [
+  "Retrieval Error",
+  "Incorrect Non-Refusal",
+  "Command/Parameter Hallucination"
+ ],
+ [
+  "Retrieval Error",
+  "Incorrect Non-Refusal",
+  "Command/Parameter Hallucination",
+  "Example Hallucination"
+ ],
+ [
+  "Retrieval Error",
+  "Incorrect Non-Refusal",
+  "Command/Parameter Hallucination",
+  "Example Hallucination"
+ ],
+ [
+  "Retrieval Error",
+  "Incorrect Non-Refusal",
+  "Command/Parameter Hallucination"
+ ],
+ [],
+ [],
+ [
+  "Missing"
+ ],
+ [],
+ [],
+ [],
+ [],
+ [
+  "Command/Parameter Hallucination",
+  "Missing"
+ ],
+ [
+  "Retrieval Error"
+ ],
+ [
+  "Retrieval Error"
+ ],
+ [
+  "Retrieval Error"
+ ],
+ [
+  "Retrieval Error"
+ ],
+ [
+  "Retrieval Error"
+ ],
+ [
+  "Retrieval Error",
+  "Missing"
+ ],
+ [
+  "Retrieval Error",
+  "Incorrect Refusal"
+ ],
+ [
+  "Command/Parameter Hallucination",
+  "Example Hallucination"
+ ],
+ [],
+ [],
+ [
+  "Command/Parameter Hallucination"
+ ],
+ [],
+ [
+  "Example Hallucination"
+ ],
+ [],
+ [
+  "Incorrect Refusal"
+ ],
+ [
+  "Incorrect Refusal"
+ ],
+ [],
+ [
+  "Incorrect Refusal"
+ ],
+ [
+  "Incorrect Refusal"
+ ],
+ [
+  "Incorrect Refusal"
+ ],
+ [
+  "Incorrect Refusal",
+  "Command/Parameter Hallucination",
+  "Missing"
+ ],
+ [],
+ [
+  "Command/Parameter Hallucination",
+  "Example Hallucination"
+ ],
+ [],
+ [
+  "Contradiction"
+ ],
+ [
+  "Incorrect Refusal",
+  "Contradiction",
+  "Missing"
+ ],
+ [
+  "Contradiction"
+ ],
+ [
+  "Incorrect Refusal",
+  "Contradiction",
+  "Missing"
+ ],
+ [
+  "Contradiction"
+ ],
+ [
+  "Incorrect Refusal",
+  "Contradiction",
+  "Missing"
+ ],
+ [
+  "Contradiction"
+ ],
+ [
+  "Command/Parameter Hallucination",
+  "Missing"
+ ],
+ [
+  "Missing"
+ ],
+ [],
+ [
+  "Missing"
+ ],
+ [
+  "Retrieval Error",
+  "Missing"
+ ],
+ [
+  "Missing"
+ ],
+ [],
+ [
+  "Missing"
+ ],
+ [
+  "Missing"
+ ],
+ [
+  "Missing"
+ ],
+ [
+  "Command/Parameter Hallucination"
+ ],
+ [
+  "Command/Parameter Hallucination"
+ ]
+]

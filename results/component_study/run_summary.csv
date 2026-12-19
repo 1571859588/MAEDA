@@ -1,0 +1,7 @@
+overall_pass,evaluation_id,variant_id,variant_kind,base_program,agent_name,correct,combined_score,primary_metric_name,primary_metric_value,program_dir,results_dir
+True,ablation_no_command_inventory_eval_1,ablation_no_command_inventory,ablation,best,claude,True,0.4877,combined_score,0.4877,program_1,analysis
+True,ablation_no_deterministic_gates_eval_1,ablation_no_deterministic_gates,ablation,best,claude,True,0.3852,combined_score,0.3852,program_1,analysis
+True,ablation_no_evidence_gating_eval_1,ablation_no_evidence_gating,ablation,best,claude,True,0.4874,combined_score,0.4874,program_1,analysis
+True,baseline_reference_eval_1,baseline_reference,baseline,reference,claude,True,0.3319,combined_score,0.3319,program_1,analysis
+True,baseline_rules_only_diagnosis_eval_1,baseline_rules_only_diagnosis,baseline,best,claude,True,0.2923,combined_score,0.2923,program_1,analysis
+True,control_best_eval_1,control_best,control,best,claude,True,0.5102,combined_score,0.5102,program_0,analysis

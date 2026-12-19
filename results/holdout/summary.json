@@ -1,0 +1,122 @@
+{
+ "holdout": {
+  "split": "holdout",
+  "n": 240,
+  "macro_f1": 0.5184,
+  "per_type": {
+   "Retrieval_Error": {
+    "precision": 0.3636,
+    "recall": 0.4,
+    "f1": 0.381,
+    "support": 60
+   },
+   "Incorrect_Refusal": {
+    "precision": 1.0,
+    "recall": 0.7222,
+    "f1": 0.8387,
+    "support": 36
+   },
+   "Incorrect_Non-Refusal": {
+    "precision": 0.9286,
+    "recall": 0.4815,
+    "f1": 0.6341,
+    "support": 27
+   },
+   "Contradiction": {
+    "precision": 0.4918,
+    "recall": 0.75,
+    "f1": 0.5941,
+    "support": 40
+   },
+   "Missing": {
+    "precision": 0.3664,
+    "recall": 0.6316,
+    "f1": 0.4638,
+    "support": 76
+   },
+   "Command/Parameter_Hallucination": {
+    "precision": 0.2857,
+    "recall": 0.2308,
+    "f1": 0.2553,
+    "support": 26
+   },
+   "Example_Hallucination": {
+    "precision": 0.6207,
+    "recall": 0.3673,
+    "f1": 0.4615,
+    "support": 49
+   }
+  },
+  "net_improvement": 0.1583,
+  "fixed": 46,
+  "broken": 8,
+  "n_right_before": 122,
+  "n_right_after": 160,
+  "misfix_rate": 0.0656,
+  "verification_coverage": 0.425,
+  "verifiable_items": 102,
+  "llm_calls": 1249,
+  "llm_cache_hits": 545,
+  "wall_seconds": 8191.7
+ },
+ "yosys": {
+  "split": "yosys",
+  "n": 99,
+  "macro_f1": 0.5078,
+  "per_type": {
+   "Retrieval_Error": {
+    "precision": 0.4167,
+    "recall": 0.3846,
+    "f1": 0.4,
+    "support": 13
+   },
+   "Incorrect_Refusal": {
+    "precision": 1.0,
+    "recall": 0.9231,
+    "f1": 0.96,
+    "support": 13
+   },
+   "Incorrect_Non-Refusal": {
+    "precision": 0.5,
+    "recall": 0.2308,
+    "f1": 0.3158,
+    "support": 13
+   },
+   "Contradiction": {
+    "precision": 0.3448,
+    "recall": 0.8333,
+    "f1": 0.4878,
+    "support": 12
+   },
+   "Missing": {
+    "precision": 0.1852,
+    "recall": 0.8333,
+    "f1": 0.303,
+    "support": 12
+   },
+   "Command/Parameter_Hallucination": {
+    "precision": 0.3077,
+    "recall": 0.6667,
+    "f1": 0.4211,
+    "support": 12
+   },
+   "Example_Hallucination": {
+    "precision": 0.6154,
+    "recall": 0.7273,
+    "f1": 0.6667,
+    "support": 11
+   }
+  },
+  "net_improvement": 0.3131,
+  "fixed": 32,
+  "broken": 1,
+  "n_right_before": 40,
+  "n_right_after": 71,
+  "misfix_rate": 0.025,
+  "verification_coverage": 0.0,
+  "verifiable_items": 0,
+  "llm_calls": 1630,
+  "llm_cache_hits": 1024,
+  "wall_seconds": 2893.1
+ }
+}
